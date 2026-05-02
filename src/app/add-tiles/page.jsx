@@ -63,7 +63,7 @@ export default function AddTilesPage() {
           <div className="max-w-md">
             <FiAlertCircle size={60} className="text-warning mx-auto mb-6" />
             <h1 className="text-3xl font-bold">Access Denied</h1>
-            <p className="py-6 text-gray-600">নতুন টাইলস যোগ করতে হলে আপনাকে অবশ্যই লগইন করতে হবে।</p>
+            <p className="py-6 text-gray-600">Please login to add new tiles to the collection.</p>
             <button onClick={() => router.push("/login")} className="btn btn-primary rounded-xl px-10">Login Now</button>
           </div>
         </div>

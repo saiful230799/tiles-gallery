@@ -18,7 +18,7 @@ export default function Footer() {
               Tiles<span className="text-primary">Gallery</span>
             </h2>
             <p className="text-sm leading-relaxed max-w-xs">
-              আমরা আপনার ঘরকে আধুনিক এবং শৈল্পিক টাইলস দিয়ে সাজিয়ে তুলতে সাহায্য করি। কোয়ালিটি এবং আভিজাত্যই আমাদের মূল লক্ষ্য।
+              We help you decorate your home with modern and artistic tiles. Quality and elegance are our primary goals
             </p>
           </div>
 
